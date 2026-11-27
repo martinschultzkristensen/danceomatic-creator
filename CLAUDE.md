@@ -1,6 +1,6 @@
 # Project notes
 
-dom-web-component (yew-web-app) is a pure web app — NOT a Tauri desktop app.
+danceomatic-creator (DanceOmatic Creator, yew-web-app) is a pure web app — NOT a Tauri desktop app.
 Do not use Tauri invoke/IPC, window.__TAURI__, or media/-path resolution here.
 (danceOmatic is a separate Tauri desktop project, used only as a visual/layout reference.)
 

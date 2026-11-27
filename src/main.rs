@@ -1,6 +1,6 @@
-use dom_web_component::DanceOmaticWebComponent;
+use danceomatic_creator::CreatorApp;
 
 
 fn main() {
-    yew::Renderer::<DanceOmaticWebComponent>::new().render();
+    yew::Renderer::<CreatorApp>::new().render();
 }

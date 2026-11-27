@@ -1,2 +1,2 @@
-# dom-web-component
-A web app that let's the user upload content, which should be fetched by the danceOmatic disctop app
+# DanceOmatic Creator
+A web app that lets users upload dancers and choreographies, which are then fetched by the DanceOmatic desktop app.

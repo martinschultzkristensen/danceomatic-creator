@@ -45,8 +45,8 @@ pub enum Route {
     AdminPage,
 }
 
-#[function_component(DanceOmaticWebComponent)]
-pub fn dom_web_component() -> Html {
+#[function_component(CreatorApp)]
+pub fn creator_app() -> Html {
     html! {
         <BrowserRouter>
             <Switch<Route> render={Callback::from(switch)} />
